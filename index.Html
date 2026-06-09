@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+
+  <title>CognitiveUx - Frontend Assignment</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="stylesheet" href="css/task1.css">
+  <link rel="stylesheet" href="css/task2.css">
+  <link rel="stylesheet" href="css/task3.css">
+</head>
+
+<body>
+
+  <header>
+
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+
+        <img src="assets/logo.svg" alt="CognitiveUx Logo" class="hero-logo">
+
+        <h1>
+          CognitiveUx Assignment Showcase
+        </h1>
+
+        <p>
+          Demonstration of UI Engineering,
+          Video Intelligence and Lead
+          Generation Experiences using
+          HTML, CSS and Vanilla JavaScript.
+        </p>
+
+      </div>
+    </section>
+    <section class="exclusive">
+      <div class="container">
+
+        <h2>Exclusive Privileges</h2>
+
+        <div class="carousel">
+
+          <button class="nav prev">&#10094;</button>
+
+          <div class="slider">
+
+            <div class="card">
+              <p class="small-text">Get</p>
+
+              <p class="label">
+                ACTIVATION VOUCHER
+              </p>
+
+              <p class="amount">
+                Flat ₹1,200/- off
+              </p>
+
+              <img src="assets/ixigo.webp" alt="ixigo">
+            </div>
+
+            <div class="card">
+              <p class="label">
+                ENJOY BENEFITS
+              </p>
+
+              <p class="small-text">
+                worth up to
+              </p>
+
+              <p class="amount">
+                ₹500/- off*
+              </p>
+
+              <p class="small-text">
+                on your tickets
+              </p>
+
+              <img src="assets/bms.webp" alt="BookMyShow">
+            </div>
+
+            <div class="card">
+              <p class="small-text">Get</p>
+
+              <p class="label">
+                ACTIVATION VOUCHER
+              </p>
+
+              <p class="small-text">
+                with up to
+              </p>
+
+              <p class="amount">
+                ₹1,500/- off*
+              </p>
+
+              <img src="assets/reliance_digital.webp" alt="Reliance Digital">
+            </div>
+
+            <div class="card">
+              <p class="small-text">Avail</p>
+
+              <p class="label">
+                APPLE OFFER
+              </p>
+
+              <p class="small-text">
+                with up to
+              </p>
+
+              <p class="amount">
+                ₹7,000/- off
+              </p>
+
+              <!-- <img src="assets/apple.webp" alt="Apple"> -->
+            </div>
+
+          </div>
+
+          <button class="nav next">&#10095;</button>
+
+        </div>
+
+        <div class="dots"></div>
+
+      </div>
+    </section>
+
+
+    <section id="task2" class="task-section">
+
+      <h2>Video Chapter Navigation</h2>
+      <div class="video-carousel">
+
+        <button id="videoPrev" class="video-nav">
+          &#10094;
+        </button>
+
+        <div class="video-wrapper">
+          <div id="player"></div>
+        </div>
+
+        <button id="videoNext" class="video-nav">
+          &#10095;
+        </button>
+
+      </div>
+
+      <div class="chapter-container">
+
+        <h3>Video Chapters</h3>
+
+        <ul id="chapterList"></ul>
+
+      </div>
+
+      <div class="generator-section">
+
+        <h3>Generate Chapters For Any YouTube Video</h3>
+        <p>
+          Paste any YouTube URL and automatically generate chapter markers.
+        </p>
+        <input id="youtubeUrl" type="text" placeholder="Paste YouTube URL">
+
+        <button id="generateBtn">
+          Generate Chapters
+        </button>
+
+        <ul id="generatedChapters"></ul>
+
+      </div>
+
+    </section>
+
+
+    <section id="task3" class="task3-section">
+
+      <h2>Video Lead Capture Experience</h2>
+      <div class="video-form-wrapper">
+
+        <div id="leadPlayer"></div>
+
+        <div id="leadFormOverlay" class="lead-form-overlay">
+
+          <div class="lead-form-card">
+
+            <button id="closeForm" class="close-btn">
+              ×
+            </button>
+
+            <h3>Interested?</h3>
+
+            <p>
+              Leave your details and we'll contact you.
+            </p>
+
+            <form id="leadForm">
+
+              <input type="text" placeholder="Full Name" required>
+
+              <input type="email" placeholder="Email Address" required>
+
+              <input type="tel" placeholder="Phone Number" required>
+
+              <button type="submit">
+                Submit
+              </button>
+
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+    <footer class="footer">
+
+      <img src="assets/logo.svg" alt="CognitiveUx" class="footer-logo">
+
+      <h3>CognitiveUx</h3>
+
+      <p class="footer-subtitle">
+        Frontend Engineering Internship Assignment
+      </p>
+
+      <p>
+        Built with HTML, CSS and Vanilla JavaScript
+      </p>
+
+      <div class="footer-divider"></div>
+
+      <div class="developer-info">
+
+        <h4>Developed By</h4>
+
+        <p><strong>Priyanshu Kumar</strong></p>
+
+        <p>Email: priyanshuk7788@gmail.com</p>
+
+        <p>Mobile: +91 9546944968</p>
+
+      </div>
+
+      <p class="copyright">
+        © 2026 CognitiveUx. All Rights Reserved.
+      </p>
+
+    </footer>
+
+    <script src="js/task1.js"></script>
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="js/task.js"></script>
+  </main>
+</body>

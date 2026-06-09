@@ -1,0 +1,87 @@
+
+#task2{
+    padding:100px 20px;
+    background:#fff;
+}
+
+#task2 h2{
+    text-align:center;
+    color:#9d2d1f;
+    margin-bottom:50px;
+    font-size:52px;
+}
+
+.video-carousel{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:20px;
+}
+
+.video-wrapper{
+    width:800px;
+    max-width:100%;
+}
+
+#player{
+    width:100%;
+}
+
+.video-nav{
+    border:none;
+    background:none;
+    font-size:50px;
+    cursor:pointer;
+    color:#9d2d1f;
+}
+
+.chapter-container{
+    margin-top:40px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.chapter-container h3{
+    margin-bottom:15px;
+}
+
+#chapterList{
+    list-style:none;
+}
+
+#chapterList li{
+    padding:12px;
+    border:1px solid #ddd;
+    margin-bottom:10px;
+    cursor:pointer;
+    border-radius:8px;
+    transition:.3s;
+}
+
+#chapterList li:hover{
+    background:#f6eee6;
+}
+
+.generator-section{
+    margin-top:60px;
+    max-width:800px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.generator-section input{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    border:1px solid #ddd;
+}
+
+.generator-section button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    background:#9d2d1f;
+    color:white;
+    cursor:pointer;
+}
